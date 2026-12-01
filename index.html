@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="API رایگان و ساده فهرست ۳۴ ولایت افغانستان، مرکز و اطلاعات اولیه — Dari Community"
+    />
+    <title>Afghanistan Provinces | ولایت‌های افغانستان — Dari Community</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#"
+          ><span class="mark">DC</span
+          ><span
+            >Dari Community <small>دیتاست‌های آزاد و کاربردی</small></span
+          ></a
+        ><span class="version">v0.1.0</span>
+      </div>
+    </header>
+    <main class="container">
+      <section class="hero">
+        <p class="eyebrow">یک API ساده و رایگان</p>
+        <h1>
+          ولایت‌های افغانستان <span dir="ltr">Afghanistan Provinces</span>
+        </h1>
+        <p class="lead">
+          اطلاعات ۳۴ ولایت افغانستان، مرکز ولایت، نام به دری، پشتو و انگلیسی، کد
+          ISO و منطقه جغرافیایی. بدون نیاز به سرور یا کلید API.
+        </p>
+        <div class="hero-actions">
+          <a
+            class="button primary"
+            href="data/provinces.json"
+            target="_blank"
+            rel="noopener"
+            >مشاهده فایل JSON <span>↗</span></a
+          ><a class="button" href="#usage">راهنمای استفاده</a>
+        </div>
+        <div class="stats">
+          <div><strong>۳۴</strong><span>ولایت</span></div>
+          <div><strong>JSON</strong><span>فرمت داده</span></div>
+          <div><strong>۰</strong><span>نیاز به کلید</span></div>
+        </div>
+      </section>
+      <section class="section" id="usage">
+        <div class="section-heading">
+          <span class="eyebrow">شروع سریع</span>
+          <h2>چگونه استفاده کنیم؟</h2>
+          <p>فایل JSON را مستقیماً با fetch در پروژه خود دریافت کنید.</p>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span>JavaScript · Fetch</span
+            ><button
+              class="copy"
+              data-copy="fetch('https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json')\n  .then(response => response.json())\n  .then(provinces => console.log(provinces));"
+            >
+              کپی کد
+            </button>
+          </div>
+          <pre><code>fetch('https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json')
+  .then(response =&gt; response.json())
+  .then(provinces =&gt; console.log(provinces));</code></pre>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span>دریافت داده</span
+            ><button
+              class="copy"
+              data-copy="https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json"
+            >
+              کپی URL
+            </button>
+          </div>
+          <pre
+            class="url"
+          ><code>https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json</code></pre>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-heading">
+          <span class="eyebrow">ساختار داده</span>
+          <h2>نمونه پاسخ API</h2>
+          <p>
+            هر ولایت یک شناسه، نام محلی و انگلیسی، مرکز، کد ISO و منطقه دارد.
+          </p>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span>JSON</span
+            ><button
+              class="copy"
+              data-copy='{ "id": 14, "name": { "fa": "کابل", "ps": "کابل", "en": "Kabul" }, "capital": { "fa": "کابل", "ps": "کابل", "en": "Kabul" }, "iso_3166_2": "AF-KAB", "region": { "fa": "مرکز", "ps": "مرکز", "en": "Central" } }'
+            >
+              کپی نمونه
+            </button>
+          </div>
+          <pre><code>{
+  "id": 14,
+  "name": { "fa": "کابل", "ps": "کابل", "en": "Kabul" },
+  "capital": { "fa": "کابل", "ps": "کابل", "en": "Kabul" },
+  "iso_3166_2": "AF-KAB",
+  "region": { "fa": "مرکز", "ps": "مرکز", "en": "Central" }
+}</code></pre>
+        </div>
+        <div class="fields">
+          <div><code>id</code><span>شناسه عددی ولایت</span></div>
+          <div><code>name.fa</code><span>نام ولایت به فارسی/دری</span></div>
+          <div><code>name.ps</code><span>نام ولایت به پشتو</span></div>
+          <div><code>name.en</code><span>نام ولایت به انگلیسی</span></div>
+          <div>
+            <code>capital.fa / ps / en</code
+            ><span>نام مرکز ولایت به سه زبان</span>
+          </div>
+          <div><code>iso_3166_2</code><span>کد استاندارد ISO 3166-2</span></div>
+          <div>
+            <code>region.fa / ps / en</code
+            ><span>منطقه جغرافیایی به سه زبان</span>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-heading">
+          <span class="eyebrow">دسترسی</span>
+          <h2>آدرس فایل‌ها</h2>
+        </div>
+        <ul class="endpoint-list">
+          <li>
+            <span>تمام ولایت‌ها</span><code>/data/provinces.json</code
+            ><a href="data/provinces.json">بازکردن ↗</a>
+          </li>
+        </ul>
+        <p class="note">
+          این نسخه یک فایل JSON ثابت است؛ API پویا، فیلتر سمت سرور یا محدودیت
+          درخواست ندارد.
+        </p>
+      </section>
+      <section class="section">
+        <div class="section-heading">
+          <span class="eyebrow">نسخه نخست</span>
+          <h2>v0.1.0</h2>
+        </div>
+        <ul class="release-list">
+          <li>فهرست ۳۴ ولایت</li>
+          <li>نام ولایت به دری، پشتو و انگلیسی</li>
+          <li>مرکز هر ولایت به دری، پشتو و انگلیسی</li>
+          <li>کد ISO 3166-2</li>
+          <li>منطقه جغرافیایی عمومی به دری، پشتو و انگلیسی</li>
+        </ul>
+        <p class="note">
+          نام‌ها و مراکز ممکن است در منابع مختلف با املای متفاوت ثبت شده باشند.
+          این پروژه داده مرجع عمومی است و برای کاربرد رسمی، اطلاعات را با منابع
+          معتبر بررسی کنید.
+        </p>
+      </section>
+      <footer>
+        <div>Dari Community</div>
+        <p>پروژه‌ای کوچک برای دسترسی آسان به داده‌های عمومی به زبان دری.</p>
+        <a href="https://github.com/Dari-Community">GitHub Organization ↗</a>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
