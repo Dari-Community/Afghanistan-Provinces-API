@@ -29,6 +29,52 @@ fetch(
   .then((provinces) => console.log(provinces));
 ```
 
+### دریافت یک ولایت بر اساس `id`
+
+برای دریافت یک ولایت مشخص، همان فایل `provinces.json` را دریافت کرده و رکورد مورد نظر را با `id` پیدا کنید. به سرور یا API جداگانه نیاز نیست.
+
+```js
+const PROVINCES_URL =
+  "https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json";
+
+async function getProvinceById(id) {
+  const provinceId = Number(id);
+
+  // شناسه نامعتبر (غیر عددی، اعشاری، صفر یا منفی) → null
+  if (!Number.isInteger(provinceId) || provinceId < 1) {
+    return null;
+  }
+
+  const response = await fetch(PROVINCES_URL);
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status}`);
+  }
+
+  const provinces = await response.json();
+  return provinces.find((province) => province.id === provinceId) ?? null;
+}
+
+getProvinceById(14).then((province) => {
+  if (province) {
+    console.log(province.name.fa, province.iso_3166_2); // کابل AF-KAB
+  } else {
+    console.log("ولایت یافت نشد");
+  }
+});
+```
+
+رفتار تابع:
+
+| ورودی                                      | نتیجه                                           |
+| ------------------------------------------ | ----------------------------------------------- |
+| `id` موجود، مانند `1` یا `14`              | آبجکت کامل همان ولایت، بدون تغییر در ساختار آن |
+| `id` عددی که وجود ندارد، مانند `99`        | `null`                                          |
+| `id` نامعتبر، مانند `"abc"`، `0`، `-1`، `2.5` | `null`                                          |
+| رشته عددی، مانند `"14"`                    | به عدد تبدیل شده و ولایت کابل برگردانده می‌شود  |
+| خطای شبکه یا پاسخ ناموفق                   | خطا (`Error`) پرتاب می‌شود                     |
+
+نمونه‌ها: `getProvinceById(1)` ولایت بدخشان (`AF-BDS`) و `getProvinceById(14)` ولایت کابل (`AF-KAB`) را برمی‌گرداند.
+
 ## ساختار داده
 
 هر رکورد شامل شناسه، نام سه‌زبانه، مرکز سه‌زبانه، کد ISO و منطقه است. نمونه:
