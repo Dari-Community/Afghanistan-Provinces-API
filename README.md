@@ -33,6 +33,8 @@ fetch(
   .then((provinces) => console.log(provinces));
 ```
 
+نمونه استفاده با Python در [docs/python-example.md](docs/python-example.md) آمده است.
+
 ## ساختار داده
 
 هر رکورد شامل شناسه، نام سه‌زبانه، مرکز سه‌زبانه، کد ISO و منطقه است. نمونه:
