@@ -57,6 +57,38 @@ fetch(
 | `iso_3166_2`          | کد استاندارد ولایت         |
 | `region.fa / ps / en` | منطقه جغرافیایی به سه زبان |
 
+## پیدا کردن ولایت با کد ISO
+
+برای پیدا کردن یک ولایت با کد ISO 3166-2 (مثلاً `AF-KAB`)، از فیلد `iso_3166_2` استفاده کنید:
+
+```js
+function findProvinceByIso(provinces, code) {
+  if (typeof code !== "string") {
+    return null;
+  }
+
+  const iso = code.trim().toUpperCase();
+  return provinces.find((province) => province.iso_3166_2 === iso) ?? null;
+}
+
+fetch(
+  "https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json",
+)
+  .then((response) => response.json())
+  .then((provinces) => {
+    const kabul = findProvinceByIso(provinces, "AF-KAB");
+    console.log(kabul.name.fa); // کابل
+
+    findProvinceByIso(provinces, "af-her"); // هرات
+    findProvinceByIso(provinces, " AF-BAL "); // بلخ
+    findProvinceByIso(provinces, "AF-XYZ"); // null
+  });
+```
+
+- حروف کوچک و فاصله‌های اول و آخر مشکلی ندارند؛ `"af-kab"` و `" AF-KAB "` هم کابل را برمی‌گردانند.
+- کد باید کامل و با `AF-` باشد؛ `"KAB"` به‌تنهایی پیدا نمی‌شود.
+- اگر کد پیدا نشود یا ورودی رشته نباشد، `null` برگردانده می‌شود و خطایی رخ نمی‌دهد.
+
 ## منابع
 
 اطلاعات و املای نام‌ها با مراجعه و تطبیق منابع عمومی تهیه شده‌اند:
