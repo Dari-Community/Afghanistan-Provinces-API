@@ -29,6 +29,8 @@ fetch(
   .then((provinces) => console.log(provinces));
 ```
 
+نمونه استفاده با PHP در [docs/php-example.md](docs/php-example.md) آمده است.
+
 ## ساختار داده
 
 هر رکورد شامل شناسه، نام سه‌زبانه، مرکز سه‌زبانه، کد ISO و منطقه است. نمونه:
