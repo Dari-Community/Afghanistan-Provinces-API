@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="README.md">دری</a> | <a href="README.ps.md">پښتو</a>
+</p>
+
 # افغانستان — ولایت‌ها | Afghanistan Provinces
 
 **دیتاست ولایت‌های افغانستان | Afghanistan Provinces Dataset**
