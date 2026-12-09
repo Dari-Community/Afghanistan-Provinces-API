@@ -57,6 +57,88 @@ fetch(
 | `iso_3166_2`          | کد استاندارد ولایت         |
 | `region.fa / ps / en` | منطقه جغرافیایی به سه زبان |
 
+## فیلتر کردن داده‌ها
+
+اگر فقط بخشی از ولایت‌ها را لازم دارید، مثلاً ولایت‌های یک منطقه، می‌توانید بعد از دریافت فایل، آن‌ها را در سمت کاربر فیلتر کنید. فایل `data/provinces.json` تغییر نمی‌کند و همیشه همه ۳۴ ولایت را دارد.
+
+این تابع کوچک را در پروژه خود کپی کنید:
+
+```js
+function getFieldValues(province, field) {
+  const value = field.split(".").reduce((item, key) => item?.[key], province);
+  return value && typeof value === "object" ? Object.values(value) : [value];
+}
+
+function filterProvinces(provinces, filters) {
+  if (typeof filters === "function") {
+    return provinces.filter(filters);
+  }
+
+  return provinces.filter((province) =>
+    Object.entries(filters).every(([field, wanted]) => {
+      const wantedValues = Array.isArray(wanted) ? wanted : [wanted];
+      const values = getFieldValues(province, field);
+      return wantedValues.some((item) => values.includes(item));
+    }),
+  );
+}
+```
+
+هر فیلد دیتاست قابل فیلتر است: `id`، `name`، `capital`، `iso_3166_2` و `region`.
+
+- اگر فقط نام فیلد را بدهید (مثلاً `region`)، مقدار در هر سه زبان بررسی می‌شود.
+- اگر زبان را هم مشخص کنید (مثلاً `region.en`)، فقط همان زبان بررسی می‌شود.
+- برای چند مقدار، یک آرایه بدهید. ولایتی برگردانده می‌شود که با یکی از آن‌ها برابر باشد.
+- اگر چند فیلد بدهید، ولایت باید با همه آن‌ها مطابقت داشته باشد.
+- برای شرط‌های دیگر می‌توانید به‌جای آبجکت، یک تابع بدهید.
+- مقایسه دقیق است؛ یعنی `"East"` با `"east"` یکی نیست.
+- اگر چیزی پیدا نشود، یک آرایه خالی (`[]`) برگردانده می‌شود.
+
+نمونه‌ها:
+
+```js
+fetch(
+  "https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json",
+)
+  .then((response) => response.json())
+  .then((provinces) => {
+    // ولایت‌های شرق (به دری، پشتو یا انگلیسی)
+    filterProvinces(provinces, { region: "شرق" }); // ۴ ولایت
+    filterProvinces(provinces, { region: "ختیځ" }); // همان ۴ ولایت
+    filterProvinces(provinces, { "region.en": "East" }); // همان ۴ ولایت
+
+    // چند منطقه با هم
+    filterProvinces(provinces, { "region.en": ["South", "Southeast", "Southwest"] }); // ۹ ولایت
+
+    // بر اساس کد ISO یا شناسه
+    filterProvinces(provinces, { iso_3166_2: "AF-HER" }); // هرات
+    filterProvinces(provinces, { id: [1, 14, 34] }); // بدخشان، کابل، زابل
+
+    // بر اساس نام ولایت یا نام مرکز
+    filterProvinces(provinces, { name: "ننګرهار" }); // ننگرهار
+    filterProvinces(provinces, { "capital.en": "Mazar-i-Sharif" }); // بلخ
+
+    // چند فیلد با هم: ولایتی در منطقه مرکز که مرکزش کابل است
+    filterProvinces(provinces, { region: "مرکز", capital: "کابل" }); // کابل
+
+    // شرط دلخواه: ولایت‌هایی که نام دری و پشتوی آن‌ها فرق دارد
+    filterProvinces(provinces, (p) => p.name.fa !== p.name.ps);
+  });
+```
+
+مناطق موجود در دیتاست:
+
+| دری      | پشتو       | English   | تعداد |
+| -------- | ---------- | --------- | ----- |
+| مرکز     | مرکز       | Central   | ۹     |
+| شمال     | شمال       | North     | ۵     |
+| شمال‌شرق | شمال ختیځ  | Northeast | ۴     |
+| شرق      | ختیځ       | East      | ۴     |
+| جنوب‌شرق | سهیل ختیځ  | Southeast | ۴     |
+| جنوب     | سهیل       | South     | ۴     |
+| جنوب‌غرب | سهیل لویدیځ | Southwest | ۱     |
+| غرب      | لویدیځ     | West      | ۳     |
+
 ## منابع
 
 اطلاعات و املای نام‌ها با مراجعه و تطبیق منابع عمومی تهیه شده‌اند:
