@@ -76,18 +76,31 @@ fetch(
 )
   .then((response) => response.json())
   .then((provinces) => {
-    const kabul = findProvinceByIso(provinces, "AF-KAB");
-    console.log(kabul.name.fa); // کابل
-
-    findProvinceByIso(provinces, "af-her"); // هرات
-    findProvinceByIso(provinces, " AF-BAL "); // بلخ
-    findProvinceByIso(provinces, "AF-XYZ"); // null
+    showProvince(provinces, "AF-KAB"); // کابل
+    showProvince(provinces, "af-her"); // هرات
+    showProvince(provinces, " AF-BAL "); // بلخ
+    showProvince(provinces, "AF-XYZ"); // ولایتی با کد «AF-XYZ» پیدا نشد.
+  })
+  .catch(() => {
+    console.error("دریافت اطلاعات ولایت‌ها ممکن نشد. لطفاً دوباره کوشش کنید.");
   });
+
+function showProvince(provinces, code) {
+  const province = findProvinceByIso(provinces, code);
+
+  if (!province) {
+    console.warn(`ولایتی با کد «${String(code).trim()}» پیدا نشد.`);
+    return;
+  }
+
+  console.log(province.name.fa);
+}
 ```
 
 - حروف کوچک و فاصله‌های اول و آخر مشکلی ندارند؛ `"af-kab"` و `" AF-KAB "` هم کابل را برمی‌گردانند.
 - کد باید کامل و با `AF-` باشد؛ `"KAB"` به‌تنهایی پیدا نمی‌شود.
-- اگر کد پیدا نشود یا ورودی رشته نباشد، `null` برگردانده می‌شود و خطایی رخ نمی‌دهد.
+- اگر کد پیدا نشود یا ورودی رشته نباشد، تابع `null` برمی‌گرداند و خطایی رخ نمی‌دهد. در نمونه بالا، در این حالت پیام «ولایتی با کد ... پیدا نشد» نشان داده می‌شود.
+- اگر فایل دریافت نشود (مثلاً مشکل اینترنت)، پیام «دریافت اطلاعات ولایت‌ها ممکن نشد» نشان داده می‌شود.
 
 ## منابع
 
