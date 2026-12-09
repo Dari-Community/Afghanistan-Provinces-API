@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="README.md">دری</a> | <a href="README.ps.md">پښتو</a>
+</p>
+
 # افغانستان — ولایت‌ها | Afghanistan Provinces
 
 **دیتاست ولایت‌های افغانستان | Afghanistan Provinces Dataset**
@@ -30,6 +34,7 @@ fetch(
 ```
 
 نمونه استفاده با PHP در [docs/php-example.md](docs/php-example.md) آمده است.
+نمونه استفاده با Python در [docs/python-example.md](docs/python-example.md) آمده است.
 
 ## ساختار داده
 
