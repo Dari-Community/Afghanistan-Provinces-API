@@ -1,84 +1,74 @@
+# دیتاست ولایت‌های افغانستان | Afghanistan Provinces Dataset
+
 <p align="center">
   <a href="README.md">دری</a> | <a href="README.ps.md">پښتو</a>
 </p>
 
-# افغانستان — ولایت‌ها | Afghanistan Provinces
-
-**دیتاست ولایت‌های افغانستان | Afghanistan Provinces Dataset**
-
 یک دیتاست ساده و رایگان شامل اطلاعات ابتدایی ۳۴ ولایت افغانستان، مناسب برای استفاده در وب‌سایت‌ها و برنامه‌ها. این پروژه به سرور، کلید API یا فریم‌ورک نیاز ندارد و می‌تواند از GitHub Pages میزبانی شود.
 
-## نسخه 0.1.0
+## محتوای دیتاست
 
-- اطلاعات ۳۴ ولایت افغانستان
-- نام ولایت به دری، پشتو و انگلیسی
-- نام مرکز هر ولایت به دری، پشتو و انگلیسی
-- کد ISO 3166-2
-- دسته‌بندی منطقه جغرافیایی به سه زبان
-- داده‌ها در قالب JSON ثابت
+هر رکورد اطلاعات یک ولایت را به سه زبان دری (`fa`)، انگلیسی (`en`) و پشتو (`ps`) در خود دارد:
 
-## استفاده
+| فیلد         | توضیح                                    |
+| ------------ | ---------------------------------------- |
+| `id`         | شناسه عددی ولایت (۱ تا ۳۴)               |
+| `name`       | نام ولایت به سه زبان                     |
+| `capital`    | مرکز ولایت به سه زبان                    |
+| `iso_3166_2` | کد استاندارد ISO 3166-2 (مثلاً `AF-KAB`) |
+| `region`     | ناحیه جغرافیایی ولایت به سه زبان         |
 
-پس از انتشار مخزن در GitHub Pages، داده‌ها از این آدرس قابل دریافت خواهند بود:
-
-`https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json`
-
-نمونه استفاده با JavaScript:
-
-```js
-fetch(
-  "https://dari-community.github.io/Afghanistan-Provinces-API/data/provinces.json",
-)
-  .then((response) => response.json())
-  .then((provinces) => console.log(provinces));
-```
-
-نمونه استفاده با Python در [docs/python-example.md](docs/python-example.md) آمده است.
-
-## ساختار داده
-
-هر رکورد شامل شناسه، نام سه‌زبانه، مرکز سه‌زبانه، کد ISO و منطقه است. نمونه:
+نمونه رکورد:
 
 ```json
 {
   "id": 14,
-  "name": { "fa": "کابل", "ps": "کابل", "en": "Kabul" },
-  "capital": { "fa": "کابل", "ps": "کابل", "en": "Kabul" },
+  "name": { "fa": "کابل", "en": "Kabul", "ps": "کابل" },
+  "capital": { "fa": "کابل", "en": "Kabul", "ps": "کابل" },
   "iso_3166_2": "AF-KAB",
-  "region": { "fa": "مرکز", "ps": "مرکز", "en": "Central" }
+  "region": { "fa": "مرکز", "en": "Central", "ps": "مرکز" }
 }
 ```
 
-### فیلدها
+## دسترسی به داده‌ها
 
-| فیلد                  | توضیح                      |
-| --------------------- | -------------------------- |
-| `id`                  | شناسه عددی ولایت           |
-| `name.fa`             | نام ولایت به دری           |
-| `name.ps`             | نام ولایت به پشتو          |
-| `name.en`             | نام ولایت به انگلیسی       |
-| `capital.fa`          | مرکز ولایت به دری          |
-| `capital.ps`          | مرکز ولایت به پشتو         |
-| `capital.en`          | مرکز ولایت به انگلیسی      |
-| `iso_3166_2`          | کد استاندارد ولایت         |
-| `region.fa / ps / en` | منطقه جغرافیایی به سه زبان |
+تمام داده‌ها در یک فایل JSON عمومی و بدون پسوند در دسترس است:
+
+```
+https://dari-community.github.io/dataset-afghanistan-provinces/api/AfghanistanProvinces
+```
+
+نمونه استفاده با JavaScript:
+
+```js
+const response = await fetch(
+  "https://dari-community.github.io/dataset-afghanistan-provinces/api/AfghanistanProvinces",
+);
+const data = await response.json();
+console.log(data.records);
+```
+
+نمونه‌های بیشتر (Python، PHP، Go و ...) و امکان جستجو و دریافت داده‌ها با فرمت‌های JSON، CSV و TSV در صفحه وب پروژه موجود است.
+
+## ساختار پروژه
+
+- `index.html` — صفحه وب برای مشاهده، جستجو و دریافت داده‌ها.
+- `api/AfghanistanProvinces` — فایل کامل داده‌ها (API عمومی).
+- `api/manifest.json` و `api/data/page-*.json` — فایل‌های صفحه‌بندی‌شده که صفحه وب از آن‌ها استفاده می‌کند.
+- `assets/config.js` — تنظیمات دیتاست (نام، توضیحات، رنگ‌ها و فیلدها).
 
 ## منابع
 
 اطلاعات و املای نام‌ها با مراجعه و تطبیق منابع عمومی تهیه شده‌اند:
 
-- [UK Government — Afghanistan Toponymic Factfile](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1184903/Afghanistan_Toponymic_factfile.pdf)
-- [Open Admin Data — Afghanistan Administrative Divisions](https://github.com/open-admin-data/afghanistan-administrative-divisions)
+- UK Government — Afghanistan Toponymic Factfile
+- Open Admin Data — Afghanistan Administrative Divisions
 - [ISO 3166-2](https://www.iso.org/iso-3166-country-codes.html) برای کدهای تقسیمات کشوری
 
-## محدودیت‌ها
+## مشارکت و پشتیبانی
 
-این دیتاست یک مرجع عمومی و غیررسمی است. املای نام‌ها، ترجمه‌ها و نام مراکز ممکن است میان منابع تفاوت داشته باشد. به‌ویژه داده‌های پشتو نیازمند بازبینی توسط گویشور/ویراستار مسلط هستند. پیش از استفاده رسمی، اطلاعات را با منابع معتبر بررسی کنید.
+اگر اشتباهی در نام‌ها یا املا دیدید، لطفاً از طریق Issue گزارش دهید (قالب «اصلاح زبان» موجود است). راهنمای کامل در [CONTRIBUTING.md](CONTRIBUTING.md) و [SUPPORT.md](SUPPORT.md) آمده است.
 
 ## مجوز
 
-پیش از استفاده یا بازنشر دیتاست، مجوز و شرایط منابع اصلی را بررسی کنید. شرایط مجوز کد و محتوای گردآوری‌شده ممکن است متفاوت باشد.
-
----
-
-ساخته‌شده با ❤️ در **Dari Community**
+شرایط استفاده در فایل [LICENSE.md](LICENSE.md) آمده است.

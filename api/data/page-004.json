@@ -1,0 +1,78 @@
+[
+  {
+    "id": 31,
+    "name": {
+      "fa": "تخار",
+      "en": "Takhar",
+      "ps": "تخار"
+    },
+    "capital": {
+      "fa": "تالقان",
+      "en": "Taloqan",
+      "ps": "تالقان"
+    },
+    "iso_3166_2": "AF-TAK",
+    "region": {
+      "fa": "شمال‌شرق",
+      "en": "Northeast",
+      "ps": "شمال ختیځ"
+    }
+  },
+  {
+    "id": 32,
+    "name": {
+      "fa": "ارزگان",
+      "en": "Uruzgan",
+      "ps": "ارزگان"
+    },
+    "capital": {
+      "fa": "ترینکوت",
+      "en": "Tarinkot",
+      "ps": "ترینکوټ"
+    },
+    "iso_3166_2": "AF-URU",
+    "region": {
+      "fa": "جنوب",
+      "en": "South",
+      "ps": "سهیل"
+    }
+  },
+  {
+    "id": 33,
+    "name": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "capital": {
+      "fa": "میدان‌شهر",
+      "en": "Maidan Shahr",
+      "ps": "میدان ښار"
+    },
+    "iso_3166_2": "AF-WAR",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  },
+  {
+    "id": 34,
+    "name": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "capital": {
+      "fa": "قلات",
+      "en": "Qalat",
+      "ps": "قلات"
+    },
+    "iso_3166_2": "AF-ZAB",
+    "region": {
+      "fa": "جنوب",
+      "en": "South",
+      "ps": "سهیل"
+    }
+  }
+]

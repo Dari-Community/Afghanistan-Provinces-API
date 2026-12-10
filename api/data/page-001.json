@@ -1,0 +1,192 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "capital": {
+      "fa": "فیض‌آباد",
+      "en": "Fayzabad",
+      "ps": "فیض‌آباد"
+    },
+    "iso_3166_2": "AF-BDS",
+    "region": {
+      "fa": "شمال‌شرق",
+      "en": "Northeast",
+      "ps": "شمال ختیځ"
+    }
+  },
+  {
+    "id": 2,
+    "name": {
+      "fa": "بادغیس",
+      "en": "Badghis",
+      "ps": "بادغیس"
+    },
+    "capital": {
+      "fa": "قلعه‌نو",
+      "en": "Qala-e-Naw",
+      "ps": "قلعه نو"
+    },
+    "iso_3166_2": "AF-BDG",
+    "region": {
+      "fa": "غرب",
+      "en": "West",
+      "ps": "لویدیځ"
+    }
+  },
+  {
+    "id": 3,
+    "name": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "capital": {
+      "fa": "پلخمری",
+      "en": "Pul-e-Khumri",
+      "ps": "پلخمري"
+    },
+    "iso_3166_2": "AF-BGL",
+    "region": {
+      "fa": "شمال‌شرق",
+      "en": "Northeast",
+      "ps": "شمال ختیځ"
+    }
+  },
+  {
+    "id": 4,
+    "name": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "capital": {
+      "fa": "مزار شریف",
+      "en": "Mazar-i-Sharif",
+      "ps": "مزار شریف"
+    },
+    "iso_3166_2": "AF-BAL",
+    "region": {
+      "fa": "شمال",
+      "en": "North",
+      "ps": "شمال"
+    }
+  },
+  {
+    "id": 5,
+    "name": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "capital": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "iso_3166_2": "AF-BAM",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  },
+  {
+    "id": 6,
+    "name": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "capital": {
+      "fa": "نیلی",
+      "en": "Nili",
+      "ps": "نیلي"
+    },
+    "iso_3166_2": "AF-DAY",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  },
+  {
+    "id": 7,
+    "name": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "capital": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "iso_3166_2": "AF-FRA",
+    "region": {
+      "fa": "غرب",
+      "en": "West",
+      "ps": "لویدیځ"
+    }
+  },
+  {
+    "id": 8,
+    "name": {
+      "fa": "فاریاب",
+      "en": "Faryab",
+      "ps": "فاریاب"
+    },
+    "capital": {
+      "fa": "میمنه",
+      "en": "Maymana",
+      "ps": "میمنه"
+    },
+    "iso_3166_2": "AF-FYB",
+    "region": {
+      "fa": "شمال",
+      "en": "North",
+      "ps": "شمال"
+    }
+  },
+  {
+    "id": 9,
+    "name": {
+      "fa": "غزنی",
+      "en": "Ghazni",
+      "ps": "غزني"
+    },
+    "capital": {
+      "fa": "غزنی",
+      "en": "Ghazni",
+      "ps": "غزني"
+    },
+    "iso_3166_2": "AF-GHA",
+    "region": {
+      "fa": "جنوب‌شرق",
+      "en": "Southeast",
+      "ps": "سهیل ختیځ"
+    }
+  },
+  {
+    "id": 10,
+    "name": {
+      "fa": "غور",
+      "en": "Ghor",
+      "ps": "غور"
+    },
+    "capital": {
+      "fa": "فیروزکوه",
+      "en": "Firoz Koh",
+      "ps": "فیروزکوه"
+    },
+    "iso_3166_2": "AF-GHO",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  }
+]

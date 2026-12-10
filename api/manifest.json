@@ -1,0 +1,28 @@
+{
+  "id": "afghanistan-provinces",
+  "title": "دیتاست ولایت‌های افغانستان",
+  "description": "اطلاعات ابتدایی ۳۴ ولایت افغانستان شامل نام، مرکز ولایت، کد ISO 3166-2 و ناحیه به سه زبان دری، انگلیسی و پشتو.",
+  "updatedAt": "2026-12-11",
+  "sourceNote": "اطلاعات و املای نام‌ها با تطبیق منابع عمومی (UK Government Toponymic Factfile، Open Admin Data و ISO 3166-2) تهیه شده است.",
+  "count": 34,
+  "recordsKey": "records",
+  "pageSize": 10,
+  "pages": [
+    {
+      "url": "./api/data/page-001.json",
+      "count": 10
+    },
+    {
+      "url": "./api/data/page-002.json",
+      "count": 10
+    },
+    {
+      "url": "./api/data/page-003.json",
+      "count": 10
+    },
+    {
+      "url": "./api/data/page-004.json",
+      "count": 4
+    }
+  ]
+}

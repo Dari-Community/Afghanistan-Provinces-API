@@ -1,0 +1,192 @@
+[
+  {
+    "id": 21,
+    "name": {
+      "fa": "لوگر",
+      "en": "Logar",
+      "ps": "لوګر"
+    },
+    "capital": {
+      "fa": "پل‌علم",
+      "en": "Puli Alam",
+      "ps": "پل علم"
+    },
+    "iso_3166_2": "AF-LOG",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  },
+  {
+    "id": 22,
+    "name": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "capital": {
+      "fa": "جلال‌آباد",
+      "en": "Jalalabad",
+      "ps": "جلال‌آباد"
+    },
+    "iso_3166_2": "AF-NAN",
+    "region": {
+      "fa": "شرق",
+      "en": "East",
+      "ps": "ختیځ"
+    }
+  },
+  {
+    "id": 23,
+    "name": {
+      "fa": "نیمروز",
+      "en": "Nimroz",
+      "ps": "نیمروز"
+    },
+    "capital": {
+      "fa": "زرنج",
+      "en": "Zaranj",
+      "ps": "زرنج"
+    },
+    "iso_3166_2": "AF-NIM",
+    "region": {
+      "fa": "جنوب‌غرب",
+      "en": "Southwest",
+      "ps": "سهیل لویدیځ"
+    }
+  },
+  {
+    "id": 24,
+    "name": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "capital": {
+      "fa": "پارون",
+      "en": "Parun",
+      "ps": "پارون"
+    },
+    "iso_3166_2": "AF-NUR",
+    "region": {
+      "fa": "شرق",
+      "en": "East",
+      "ps": "ختیځ"
+    }
+  },
+  {
+    "id": 25,
+    "name": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "capital": {
+      "fa": "شرنه",
+      "en": "Sharana",
+      "ps": "ښرنه"
+    },
+    "iso_3166_2": "AF-PIA",
+    "region": {
+      "fa": "جنوب‌شرق",
+      "en": "Southeast",
+      "ps": "سهیل ختیځ"
+    }
+  },
+  {
+    "id": 26,
+    "name": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "capital": {
+      "fa": "گردیز",
+      "en": "Gardez",
+      "ps": "ګردیز"
+    },
+    "iso_3166_2": "AF-PKA",
+    "region": {
+      "fa": "جنوب‌شرق",
+      "en": "Southeast",
+      "ps": "سهیل ختیځ"
+    }
+  },
+  {
+    "id": 27,
+    "name": {
+      "fa": "پنجشیر",
+      "en": "Panjshir",
+      "ps": "پنجشیر"
+    },
+    "capital": {
+      "fa": "بازارک",
+      "en": "Bazarak",
+      "ps": "بازارک"
+    },
+    "iso_3166_2": "AF-PAN",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  },
+  {
+    "id": 28,
+    "name": {
+      "fa": "پروان",
+      "en": "Parwan",
+      "ps": "پروان"
+    },
+    "capital": {
+      "fa": "چاریکار",
+      "en": "Charikar",
+      "ps": "چاریکار"
+    },
+    "iso_3166_2": "AF-PAR",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  },
+  {
+    "id": 29,
+    "name": {
+      "fa": "سمنگان",
+      "en": "Samangan",
+      "ps": "سمنگان"
+    },
+    "capital": {
+      "fa": "ایبک",
+      "en": "Aybak",
+      "ps": "ایبک"
+    },
+    "iso_3166_2": "AF-SAM",
+    "region": {
+      "fa": "شمال",
+      "en": "North",
+      "ps": "شمال"
+    }
+  },
+  {
+    "id": 30,
+    "name": {
+      "fa": "سرپل",
+      "en": "Sar-e-Pul",
+      "ps": "سرپل"
+    },
+    "capital": {
+      "fa": "سرپل",
+      "en": "Sar-e-Pul",
+      "ps": "سرپل"
+    },
+    "iso_3166_2": "AF-SAR",
+    "region": {
+      "fa": "شمال",
+      "en": "North",
+      "ps": "شمال"
+    }
+  }
+]

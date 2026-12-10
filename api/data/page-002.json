@@ -1,0 +1,192 @@
+[
+  {
+    "id": 11,
+    "name": {
+      "fa": "هلمند",
+      "en": "Helmand",
+      "ps": "هلمند"
+    },
+    "capital": {
+      "fa": "لشکرگاه",
+      "en": "Lashkar Gah",
+      "ps": "لښکرګاه"
+    },
+    "iso_3166_2": "AF-HEL",
+    "region": {
+      "fa": "جنوب",
+      "en": "South",
+      "ps": "سهیل"
+    }
+  },
+  {
+    "id": 12,
+    "name": {
+      "fa": "هرات",
+      "en": "Herat",
+      "ps": "هرات"
+    },
+    "capital": {
+      "fa": "هرات",
+      "en": "Herat",
+      "ps": "هرات"
+    },
+    "iso_3166_2": "AF-HER",
+    "region": {
+      "fa": "غرب",
+      "en": "West",
+      "ps": "لویدیځ"
+    }
+  },
+  {
+    "id": 13,
+    "name": {
+      "fa": "جوزجان",
+      "en": "Jawzjan",
+      "ps": "جوزجان"
+    },
+    "capital": {
+      "fa": "شبرغان",
+      "en": "Sheberghan",
+      "ps": "شبرغان"
+    },
+    "iso_3166_2": "AF-JOW",
+    "region": {
+      "fa": "شمال",
+      "en": "North",
+      "ps": "شمال"
+    }
+  },
+  {
+    "id": 14,
+    "name": {
+      "fa": "کابل",
+      "en": "Kabul",
+      "ps": "کابل"
+    },
+    "capital": {
+      "fa": "کابل",
+      "en": "Kabul",
+      "ps": "کابل"
+    },
+    "iso_3166_2": "AF-KAB",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  },
+  {
+    "id": 15,
+    "name": {
+      "fa": "کندهار",
+      "en": "Kandahar",
+      "ps": "کندهار"
+    },
+    "capital": {
+      "fa": "کندهار",
+      "en": "Kandahar",
+      "ps": "کندهار"
+    },
+    "iso_3166_2": "AF-KAN",
+    "region": {
+      "fa": "جنوب",
+      "en": "South",
+      "ps": "سهیل"
+    }
+  },
+  {
+    "id": 16,
+    "name": {
+      "fa": "کاپیسا",
+      "en": "Kapisa",
+      "ps": "کاپیسا"
+    },
+    "capital": {
+      "fa": "محمود راقی",
+      "en": "Mahmud Raqi",
+      "ps": "محمودراقي"
+    },
+    "iso_3166_2": "AF-KAP",
+    "region": {
+      "fa": "مرکز",
+      "en": "Central",
+      "ps": "مرکز"
+    }
+  },
+  {
+    "id": 17,
+    "name": {
+      "fa": "خوست",
+      "en": "Khost",
+      "ps": "خوست"
+    },
+    "capital": {
+      "fa": "خوست",
+      "en": "Khost",
+      "ps": "خوست"
+    },
+    "iso_3166_2": "AF-KHO",
+    "region": {
+      "fa": "جنوب‌شرق",
+      "en": "Southeast",
+      "ps": "سهیل ختیځ"
+    }
+  },
+  {
+    "id": 18,
+    "name": {
+      "fa": "کنر",
+      "en": "Kunar",
+      "ps": "کنر"
+    },
+    "capital": {
+      "fa": "اسعدآباد",
+      "en": "Asadabad",
+      "ps": "اسعدآباد"
+    },
+    "iso_3166_2": "AF-KNR",
+    "region": {
+      "fa": "شرق",
+      "en": "East",
+      "ps": "ختیځ"
+    }
+  },
+  {
+    "id": 19,
+    "name": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "capital": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "iso_3166_2": "AF-KDZ",
+    "region": {
+      "fa": "شمال‌شرق",
+      "en": "Northeast",
+      "ps": "شمال ختیځ"
+    }
+  },
+  {
+    "id": 20,
+    "name": {
+      "fa": "لغمان",
+      "en": "Laghman",
+      "ps": "لغمان"
+    },
+    "capital": {
+      "fa": "مهترلام",
+      "en": "Mehtarlam",
+      "ps": "مهترلام"
+    },
+    "iso_3166_2": "AF-LAG",
+    "region": {
+      "fa": "شرق",
+      "en": "East",
+      "ps": "ختیځ"
+    }
+  }
+]

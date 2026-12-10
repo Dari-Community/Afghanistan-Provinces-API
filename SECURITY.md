@@ -1,10 +1,10 @@
-# Security Policy — Afghanistan Provinces
+# Security Policy — Afghanistan Provinces Dataset
 
-The security of Afghanistan Provinces and its users is important to us.
+The security of Afghanistan Provinces Dataset and its users is important to us.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in Afghanistan Provinces, please report it responsibly.
+If you discover a security vulnerability in Afghanistan Provinces Dataset, please report it responsibly.
 
 ### Preferred Reporting Method
 
@@ -43,6 +43,6 @@ However, response times, remediation timelines, and security updates are not gua
 
 Please allow the maintainers reasonable time to investigate and address reported vulnerabilities before publicly disclosing them.
 
-We appreciate responsible disclosure and the effort you make to protect Afghanistan Provinces and its users.
+We appreciate responsible disclosure and the effort you make to protect Afghanistan Provinces Dataset and its users.
 
-Thank you for helping keep Afghanistan Provinces secure.
+Thank you for helping keep Afghanistan Provinces Dataset secure.
