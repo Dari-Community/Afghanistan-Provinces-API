@@ -46,6 +46,26 @@
           <div><strong>۰</strong><span>نیاز به کلید</span></div>
         </div>
       </section>
+      <section class="section search" id="search" aria-labelledby="search-title">
+        <div class="section-heading">
+          <span class="eyebrow">جستجو</span>
+          <h2 id="search-title">جستجوی ولایت</h2>
+          <p>نام ولایت را به دری، پشتو یا انگلیسی بنویسید.</p>
+        </div>
+        <form class="search-form" role="search" onsubmit="return false">
+          <label for="province-search">نام ولایت</label>
+          <input
+            id="province-search"
+            type="search"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="مثلاً: کابل، کندهار یا Herat"
+            aria-describedby="search-status"
+          />
+        </form>
+        <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
+        <ul id="search-results" class="search-results"></ul>
+      </section>
       <section class="section" id="usage">
         <div class="section-heading">
           <span class="eyebrow">شروع سریع</span>
